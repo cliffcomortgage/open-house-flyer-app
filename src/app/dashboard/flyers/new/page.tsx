@@ -448,7 +448,7 @@ function RealtorStep({
               ) : (
                 <div
                   className="w-10 h-10 rounded-full flex items-center justify-center text-white text-sm font-bold shrink-0"
-                  style={{ backgroundColor: r.brandPrimary || "#6633cc" }}
+                  style={{ backgroundColor: r.brandPrimary || "#0d0d0d" }}
                 >
                   {r.firstName[0]}{r.lastName[0]}
                 </div>
@@ -833,8 +833,7 @@ function PreviewStep({
         </Button>
         <Button
           type="button"
-          style={{ backgroundColor: "#6633cc" }}
-          className="text-white flex-1"
+          className="flex-1"
           onClick={() => onSave("SAVED")}
           disabled={isSaving}
         >
@@ -1037,8 +1036,6 @@ export default function NewFlyerPage() {
           </Button>
           <Button
             type="button"
-            style={{ backgroundColor: "#6633cc" }}
-            className="text-white"
             onClick={advance}
             disabled={!canAdvance()}
           >

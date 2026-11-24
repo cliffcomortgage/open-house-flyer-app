@@ -505,8 +505,6 @@ export default function NewRealtorPage() {
           </Button>
           <Button
             type="submit"
-            style={{ backgroundColor: "#6633cc" }}
-            className="text-white"
             disabled={isSubmitting}
           >
             {isSubmitting ? (

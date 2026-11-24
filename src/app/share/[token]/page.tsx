@@ -54,7 +54,7 @@ export default async function SharePage({
   }
 
   const flyer = flyerResult.flyer;
-  const primaryColor = flyer.realtor?.brandPrimary || company?.primaryColor || "#6633cc";
+  const primaryColor = flyer.realtor?.brandPrimary || company?.primaryColor || "#0d0d0d";
   const qrCodeDataUrl = flyer.qrCodeData ? await generateQRCodeDataURL(flyer.qrCodeData) : null;
 
   if (!company || !flyer.loanOfficer || !flyer.propertyData) notFound();

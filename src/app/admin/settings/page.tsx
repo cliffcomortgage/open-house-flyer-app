@@ -118,7 +118,7 @@ export default function AdminSettingsPage() {
     formState: { errors },
   } = useForm<SettingsForm>({
     resolver: zodResolver(settingsSchema),
-    defaultValues: { primaryColor: "#6633cc", secondaryColor: "#0d0d0d" },
+    defaultValues: { primaryColor: "#0d0d0d", secondaryColor: "#0d0d0d" },
   });
 
   useEffect(() => {
@@ -219,7 +219,7 @@ export default function AdminSettingsPage() {
     }
   };
 
-  const primaryColor = watch("primaryColor") || "#6633cc";
+  const primaryColor = watch("primaryColor") || "#0d0d0d";
   const secondaryColor = watch("secondaryColor") || "#0d0d0d";
   const companyName = watch("name") || "Cliffco Mortgage Bank";
   const primaryIsLight = isLightColor(primaryColor);
@@ -412,7 +412,7 @@ export default function AdminSettingsPage() {
                     className="h-9 font-mono text-sm"
                     value={primaryColor}
                     onChange={(e) => setValue("primaryColor", e.target.value)}
-                    placeholder="#6633cc"
+                    placeholder="#0d0d0d"
                   />
                 </div>
               </div>
@@ -478,7 +478,7 @@ export default function AdminSettingsPage() {
         </Card>
 
         <div className="flex justify-end">
-          <Button type="submit" style={{ backgroundColor: "#6633cc" }} className="text-white" disabled={isSaving}>
+          <Button type="submit" disabled={isSaving}>
             {isSaving ? <><Loader2 className="w-4 h-4 mr-2 animate-spin" />Saving…</> : "Save Settings"}
           </Button>
         </div>

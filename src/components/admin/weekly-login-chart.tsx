@@ -25,7 +25,7 @@ export function WeeklyLoginChart({ data }: WeeklyLoginChartProps) {
   return (
     <div
       className="viz-root relative"
-      style={{ ["--series-1" as string]: "#6633cc" }}
+      style={{ ["--series-1" as string]: "#0d0d0d" }}
     >
       <div className="flex">
         {/* Y axis */}
@@ -79,7 +79,7 @@ export function WeeklyLoginChart({ data }: WeeklyLoginChartProps) {
                       height: `${Math.max(heightPct, d.count > 0 ? 2 : 0)}%`,
                       backgroundColor: "var(--series-1)",
                       opacity: isHovered ? 0.8 : 1,
-                      borderRadius: "4px 4px 0 0",
+                      borderRadius: "0",
                       transition: "opacity 120ms ease",
                     }}
                   />

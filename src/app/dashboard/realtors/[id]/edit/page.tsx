@@ -483,7 +483,7 @@ export default function EditRealtorPage() {
           <Button asChild variant="outline" type="button">
             <Link href="/dashboard/realtors">Cancel</Link>
           </Button>
-          <Button type="submit" style={{ backgroundColor: "#6633cc" }} className="text-white" disabled={isSubmitting}>
+          <Button type="submit" disabled={isSubmitting}>
             {isSubmitting ? (
               <><Loader2 className="w-4 h-4 mr-2 animate-spin" />Saving…</>
             ) : "Save Changes"}

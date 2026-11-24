@@ -576,8 +576,6 @@ export default function ComplianceReviewPage() {
                 type="button"
                 size="sm"
                 variant={isEditingPhotos ? "default" : "outline"}
-                className={isEditingPhotos ? "text-white" : undefined}
-                style={isEditingPhotos ? { backgroundColor: "#6633cc" } : undefined}
                 onClick={() => setIsEditingPhotos((v) => !v)}
               >
                 <Move className="w-3.5 h-3.5 mr-1.5" />

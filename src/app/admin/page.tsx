@@ -61,8 +61,8 @@ export default async function AdminPage() {
                 <p className="text-xs font-medium text-slate-500 uppercase tracking-wide">Total Flyers</p>
                 <p className="text-3xl font-bold text-slate-900 mt-1 tabular-nums">{totalFlyers}</p>
               </div>
-              <div className="w-10 h-10 rounded-lg bg-purple-50 flex items-center justify-center">
-                <FileText className="w-5 h-5 text-purple-600" />
+              <div className="w-10 h-10 rounded-lg bg-slate-100 flex items-center justify-center">
+                <FileText className="w-5 h-5 text-slate-900" />
               </div>
             </div>
           </CardContent>
@@ -89,8 +89,8 @@ export default async function AdminPage() {
         <Link href="/admin/analytics">
           <div className="group bg-white rounded-xl border border-slate-200 p-5 hover:shadow-sm transition-shadow cursor-pointer">
             <div className="flex items-center justify-between mb-3">
-              <div className="w-10 h-10 rounded-lg bg-purple-50 flex items-center justify-center">
-                <BarChart3 className="w-5 h-5 text-purple-600" />
+              <div className="w-10 h-10 rounded-lg bg-slate-100 flex items-center justify-center">
+                <BarChart3 className="w-5 h-5 text-slate-900" />
               </div>
               <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-slate-500 transition-colors" />
             </div>

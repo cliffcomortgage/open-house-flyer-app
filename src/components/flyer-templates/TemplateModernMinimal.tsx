@@ -22,7 +22,7 @@ export function TemplateModernMinimal({
   distributionState,
   onPhotoPositionChange,
 }: TemplateModernMinimalProps) {
-  const primaryColor = realtor?.brandPrimary || company.primaryColor || "#6633cc";
+  const primaryColor = realtor?.brandPrimary || company.primaryColor || "#0d0d0d";
   const heroPhoto = propertyData.photos?.[0];
 
   const formattedDate = propertyData.openHouseDate

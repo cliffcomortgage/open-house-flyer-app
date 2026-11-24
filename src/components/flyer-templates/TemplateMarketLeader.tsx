@@ -237,7 +237,7 @@ export function TemplateMarketLeader({
   distributionState,
   onPhotoPositionChange,
 }: TemplateMarketLeaderProps) {
-  const primaryColor = realtor?.brandPrimary || company.primaryColor || "#6633cc";
+  const primaryColor = realtor?.brandPrimary || company.primaryColor || "#0d0d0d";
   const photos = propertyData.photos || [];
   const scenarios = (loanScenarios || []).slice(0, 3);
 

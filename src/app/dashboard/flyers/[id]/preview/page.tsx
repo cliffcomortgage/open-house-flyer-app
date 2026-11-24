@@ -265,8 +265,6 @@ export default function FlyerPreviewPage() {
           </Button>
           <Button
             variant={isEditingPhotos ? "default" : "outline"}
-            className={isEditingPhotos ? "text-white" : undefined}
-            style={isEditingPhotos ? { backgroundColor: "#6633cc" } : undefined}
             onClick={() => setIsEditingPhotos((v) => !v)}
             disabled={isLocked}
             title={isLocked ? lockedTitle : undefined}
@@ -285,8 +283,6 @@ export default function FlyerPreviewPage() {
             </Button>
           )}
           <Button
-            style={{ backgroundColor: "#6633cc" }}
-            className="text-white"
             onClick={handleDownloadPDF}
             disabled={isDownloading || isLocked}
             title={isLocked ? lockedTitle : undefined}
@@ -362,8 +358,6 @@ export default function FlyerPreviewPage() {
             </div>
             <Button
               size="sm"
-              style={{ backgroundColor: "#6633cc" }}
-              className="text-white"
               onClick={handleSaveText}
               disabled={isSavingText}
             >

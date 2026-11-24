@@ -87,7 +87,7 @@ export default async function AdminAnalyticsPage() {
           iconBg="bg-emerald-50"
           iconColor="text-emerald-600"
         />
-        <StatCard label="Total flyers" value={summary.totalFlyers} icon={FileText} iconBg="bg-purple-50" iconColor="text-purple-600" />
+        <StatCard label="Total flyers" value={summary.totalFlyers} icon={FileText} iconBg="bg-slate-100" iconColor="text-slate-900" />
         <StatCard label="Total realtors" value={summary.totalRealtors} icon={Contact} iconBg="bg-sky-50" iconColor="text-sky-600" />
       </div>
 

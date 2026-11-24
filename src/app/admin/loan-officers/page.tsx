@@ -87,9 +87,9 @@ function HeadshotDropzone({ value, onChange }: { value: string | null; onChange:
           </button>
         </div>
       ) : (
-        <div {...getRootProps()} className={cn("border-2 border-dashed rounded-lg p-4 text-center cursor-pointer transition-colors", isDragActive ? "border-violet-400 bg-violet-50" : "border-slate-200 hover:border-slate-300")}>
+        <div {...getRootProps()} className={cn("border-2 border-dashed rounded-lg p-4 text-center cursor-pointer transition-colors", isDragActive ? "border-foreground bg-muted" : "border-slate-200 hover:border-slate-300")}>
           <input {...getInputProps()} />
-          {uploading ? <Loader2 className="w-4 h-4 animate-spin mx-auto text-violet-500" /> : (
+          {uploading ? <Loader2 className="w-4 h-4 animate-spin mx-auto text-foreground" /> : (
             <>
               <Upload className="w-4 h-4 mx-auto text-slate-400 mb-1" />
               <p className="text-xs text-slate-500">{isDragActive ? "Drop here" : "Drag & drop or click"}</p>
@@ -248,10 +248,10 @@ export default function AdminLoanOfficersPage() {
               display: "inline-flex",
               alignItems: "center",
               gap: "8px",
-              backgroundColor: "#6633cc",
+              backgroundColor: "#0d0d0d",
               color: "white",
               border: "none",
-              borderRadius: "8px",
+              borderRadius: "0",
               padding: "8px 16px",
               fontSize: "14px",
               fontWeight: "500",
@@ -302,8 +302,6 @@ export default function AdminLoanOfficersPage() {
                 </Button>
                 <Button
                   type="submit"
-                  style={{ backgroundColor: "#6633cc" }}
-                  className="text-white"
                   disabled={isSubmitting}
                 >
                   {isSubmitting ? <><Loader2 className="w-4 h-4 mr-2 animate-spin" />Creating…</> : "Create Account"}

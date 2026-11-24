@@ -79,7 +79,7 @@ function FlyerCard({ flyer, onDelete }: { flyer: Flyer; onDelete: () => void }) 
 
   return (
     <div className="bg-white rounded-xl border border-slate-200 overflow-hidden hover:shadow-sm transition-shadow group">
-      <div className="h-36 relative flex items-center justify-center" style={{ backgroundColor: "#6633cc" }}>
+      <div className="h-36 relative flex items-center justify-center" style={{ backgroundColor: "#0d0d0d" }}>
         {propertyData?.photos?.[0] ? (
           <img src={propertyData.photos[0]} alt="Property" className="w-full h-full object-cover" />
         ) : (
@@ -227,7 +227,7 @@ export default function RealtorFlyersPage() {
             {flyers.length} flyer{flyers.length !== 1 ? "s" : ""} total
           </p>
         </div>
-        <Button asChild style={{ backgroundColor: "#6633cc" }} className="text-white">
+        <Button asChild>
           <Link href="/realtor/flyers/new">
             <Plus className="w-4 h-4 mr-2" />
             Create Flyer
@@ -280,7 +280,7 @@ export default function RealtorFlyersPage() {
               : "Create your first listing flyer to get started."}
           </p>
           {statusFilter === "ALL" && (
-            <Button asChild style={{ backgroundColor: "#6633cc" }} className="text-white">
+            <Button asChild>
               <Link href="/realtor/flyers/new">
                 <Plus className="w-4 h-4 mr-2" />
                 Create your first flyer

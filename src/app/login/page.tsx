@@ -64,20 +64,6 @@ export default function LoginPage() {
         className="hidden lg:flex lg:w-1/2 flex-col justify-between p-12 text-white relative overflow-hidden"
         style={{ backgroundColor: "#0d0d0d" }}
       >
-        {/* Decorative accents */}
-        <div
-          className="absolute bottom-0 right-0 w-96 h-96 rounded-full opacity-10"
-          style={{ backgroundColor: "#6633cc", transform: "translate(30%, 30%)" }}
-        />
-        <div
-          className="absolute top-24 right-12 w-32 h-32 rounded-full opacity-10"
-          style={{ backgroundColor: "#bde8f1" }}
-        />
-        <div
-          className="absolute top-1/2 left-0 w-48 h-48 rounded-full opacity-5"
-          style={{ backgroundColor: "#6633cc", transform: "translate(-50%, -50%)" }}
-        />
-
         <div className="relative z-10">
           <div className="mb-16">
             <Image
@@ -161,8 +147,7 @@ export default function LoginPage() {
                   </Label>
                   <Link
                     href="/forgot-password"
-                    className="text-xs font-medium hover:underline"
-                    style={{ color: "#6633cc" }}
+                    className="text-xs font-medium text-foreground hover:underline"
                   >
                     Forgot password?
                   </Link>
@@ -188,8 +173,7 @@ export default function LoginPage() {
 
               <Button
                 type="submit"
-                className="w-full h-11 text-white font-semibold text-sm mt-2"
-                style={{ backgroundColor: "#6633cc" }}
+                className="w-full h-11 font-semibold text-sm mt-2"
                 disabled={isLoading}
               >
                 {isLoading ? (

@@ -71,9 +71,9 @@ function HeadshotDropzone({ value, onChange }: { value: string | null; onChange:
           </button>
         </div>
       ) : (
-        <div {...getRootProps()} className={cn("border-2 border-dashed rounded-lg p-6 text-center cursor-pointer transition-colors", isDragActive ? "border-violet-400 bg-violet-50" : "border-slate-200 hover:border-slate-300")}>
+        <div {...getRootProps()} className={cn("border-2 border-dashed rounded-lg p-6 text-center cursor-pointer transition-colors", isDragActive ? "border-foreground bg-muted" : "border-slate-200 hover:border-slate-300")}>
           <input {...getInputProps()} />
-          {uploading ? <Loader2 className="w-5 h-5 animate-spin mx-auto text-violet-500" /> : (
+          {uploading ? <Loader2 className="w-5 h-5 animate-spin mx-auto text-foreground" /> : (
             <>
               <Upload className="w-5 h-5 mx-auto text-slate-400 mb-2" />
               <p className="text-xs text-slate-500">{isDragActive ? "Drop here" : "Drag & drop or click to upload"}</p>
@@ -285,8 +285,6 @@ export default function EditLoanOfficerPage() {
           </Button>
           <Button
             type="submit"
-            style={{ backgroundColor: "#6633cc" }}
-            className="text-white"
             disabled={isSaving}
           >
             {isSaving ? <><Loader2 className="w-4 h-4 mr-2 animate-spin" />Saving…</> : "Save Changes"}

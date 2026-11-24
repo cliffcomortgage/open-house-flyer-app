@@ -175,7 +175,7 @@ export function FlyerFooter({
   distributionState,
   loanScenarios,
 }: FlyerFooterProps) {
-  const primaryColor = realtor?.brandPrimary || company.primaryColor || "#6633cc";
+  const primaryColor = realtor?.brandPrimary || company.primaryColor || "#0d0d0d";
 
   const stateSentence = distributionState ? company.stateDisclaimers?.[distributionState] : undefined;
   const rateDisclaimers = (loanScenarios || [])

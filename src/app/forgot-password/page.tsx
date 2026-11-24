@@ -101,8 +101,7 @@ export default function ForgotPasswordPage() {
 
                 <Button
                   type="submit"
-                  className="w-full h-11 text-white font-semibold text-sm mt-2"
-                  style={{ backgroundColor: "#6633cc" }}
+                  className="w-full h-11 font-semibold text-sm mt-2"
                   disabled={isLoading}
                 >
                   {isLoading ? (

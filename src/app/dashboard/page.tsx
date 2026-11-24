@@ -67,7 +67,7 @@ export default async function DashboardPage() {
               Add Realtor
             </Link>
           </Button>
-          <Button asChild size="sm" style={{ backgroundColor: "#6633cc" }} className="text-white">
+          <Button asChild size="sm">
             <Link href="/dashboard/flyers/new">
               <Plus className="w-4 h-4 mr-1.5" />
               Create Flyer
@@ -125,8 +125,8 @@ export default async function DashboardPage() {
                   {totalRealtors}
                 </p>
               </div>
-              <div className="w-10 h-10 rounded-lg bg-purple-50 flex items-center justify-center">
-                <Users className="w-5 h-5 text-purple-600" />
+              <div className="w-10 h-10 rounded-lg bg-slate-100 flex items-center justify-center">
+                <Users className="w-5 h-5 text-slate-900" />
               </div>
             </div>
           </CardContent>
@@ -153,7 +153,7 @@ export default async function DashboardPage() {
             <div className="py-16 text-center">
               <FileText className="w-8 h-8 text-slate-300 mx-auto mb-3" />
               <p className="text-sm text-slate-500 mb-4">No flyers yet</p>
-              <Button asChild size="sm" style={{ backgroundColor: "#6633cc" }} className="text-white">
+              <Button asChild size="sm">
                 <Link href="/dashboard/flyers/new">
                   <Plus className="w-4 h-4 mr-1.5" />
                   Create your first flyer
@@ -262,7 +262,7 @@ export default async function DashboardPage() {
           Quick Actions
         </h2>
         <div className="flex flex-wrap gap-3">
-          <Button asChild style={{ backgroundColor: "#6633cc" }} className="text-white">
+          <Button asChild>
             <Link href="/dashboard/flyers/new">
               <Plus className="w-4 h-4 mr-2" />
               Create New Flyer

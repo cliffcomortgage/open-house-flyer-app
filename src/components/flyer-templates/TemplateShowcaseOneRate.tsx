@@ -38,7 +38,7 @@ export function TemplateShowcaseOneRate({
   distributionState,
   onPhotoPositionChange,
 }: TemplateShowcaseOneRateProps) {
-  const primaryColor = realtor?.brandPrimary || company.primaryColor || "#6633cc";
+  const primaryColor = realtor?.brandPrimary || company.primaryColor || "#0d0d0d";
   const heroPhoto = propertyData.photos?.[0];
   const scenario = loanScenarios?.[0];
 

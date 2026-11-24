@@ -49,7 +49,7 @@ export default async function RealtorDashboardPage() {
           <h1 className="text-2xl font-bold text-slate-900">Welcome back, {realtor.firstName}!</h1>
           <p className="text-slate-500 mt-1 text-sm">Here&apos;s what&apos;s happening with your listing flyers.</p>
         </div>
-        <Button asChild size="sm" style={{ backgroundColor: "#6633cc" }} className="text-white">
+        <Button asChild size="sm">
           <Link href="/realtor/flyers/new">
             <Plus className="w-4 h-4 mr-1.5" />
             Create Flyer
@@ -113,7 +113,7 @@ export default async function RealtorDashboardPage() {
             <div className="py-16 text-center">
               <FileText className="w-8 h-8 text-slate-300 mx-auto mb-3" />
               <p className="text-sm text-slate-500 mb-4">No flyers yet</p>
-              <Button asChild size="sm" style={{ backgroundColor: "#6633cc" }} className="text-white">
+              <Button asChild size="sm">
                 <Link href="/realtor/flyers/new">
                   <Plus className="w-4 h-4 mr-1.5" />
                   Create your first flyer

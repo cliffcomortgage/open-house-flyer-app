@@ -39,11 +39,17 @@ Default admin login after seed: `admin@cliffcomortgage.com` / `ChangeMe123!`
 - `prisma/schema.prisma` — Database schema
 
 ## Brand
-- **Primary**: `#6633cc` (purple)
-- **Dark**: `#0d0d0d` (near-black)
-- **Sky**: `#bde8f1` (light blue accent)
-- **Font**: Open Sans (via `next/font/google`)
-- Logo files: `public/logo-black.png` (on light), `public/logo-white.png` (on dark)
+2026 guidelines (`branding/Assets & Logos/Brand Guide/Cliffco_Brand_Guidelines.pdf`): black, white and one blue. No purple.
+- **Black** (primary): `#0d0d0d` — buttons, headlines, the plate
+- **White** (primary): `#ffffff` — every background
+- **Sky** (accent): `#bde8f1` — used sparingly (one boxed word, chart highlight); never on buttons, borders, or body text
+- **Graphite** (panels): `#3d4040` — body text on white, cards on black
+- **Soft Gray** (body on black): `#b3b2b4`
+- **Airy Gray** (light surface): `#f0eef1` — hover/active surfaces, muted panels
+- **Fonts**: Outfit (primary — headlines/body/buttons, via `next/font/google`), IBM Plex Mono (labels, figures, NMLS numbers — `font-mono`)
+- Square corners throughout (`--radius: 0` in `globals.css`)
+- Logo files: `public/logo-black.png` (black plate, on light), `public/logo-white.png` (white plate, on dark), `public/logos/Icon Black.png` / `Icon White.png` (CMB icon, <96px uses)
+- `company.logoUrl` (shown in the flyer footer) is a DB-stored upload via Admin → Company Settings, not a static file — re-upload the new logo there separately
 
 ## Related repos
 - **cliffcomortgage/cliffco-site** — Main Cliffco website, microsites, brand assets, email campaigns

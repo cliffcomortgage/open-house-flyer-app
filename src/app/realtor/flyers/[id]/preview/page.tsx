@@ -158,8 +158,6 @@ export default function RealtorFlyerPreviewPage() {
             </Button>
           )}
           <Button
-            style={{ backgroundColor: "#6633cc" }}
-            className="text-white"
             onClick={handleDownloadPDF}
             disabled={isDownloading}
           >

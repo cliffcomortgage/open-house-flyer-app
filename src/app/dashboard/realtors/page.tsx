@@ -32,7 +32,7 @@ function RealtorCard({
   inviting: boolean;
 }) {
   const initials = `${realtor.firstName[0]}${realtor.lastName[0]}`.toUpperCase();
-  const brandColor = realtor.brandPrimary || "#6633cc";
+  const brandColor = realtor.brandPrimary || "#0d0d0d";
 
   return (
     <div className="bg-white rounded-xl border border-slate-200 overflow-hidden hover:shadow-sm transition-shadow">
@@ -253,7 +253,7 @@ export default function RealtorsPage() {
             {realtors.length} realtor{realtors.length !== 1 ? "s" : ""} saved
           </p>
         </div>
-        <Button asChild style={{ backgroundColor: "#6633cc" }} className="text-white">
+        <Button asChild>
           <Link href="/dashboard/realtors/new">
             <Plus className="w-4 h-4 mr-2" />
             Add Realtor
@@ -276,7 +276,7 @@ export default function RealtorsPage() {
           <p className="text-sm text-slate-400 mb-6">
             Add your partner realtors to quickly include them on flyers.
           </p>
-          <Button asChild style={{ backgroundColor: "#6633cc" }} className="text-white">
+          <Button asChild>
             <Link href="/dashboard/realtors/new">
               <Plus className="w-4 h-4 mr-2" />
               Add your first realtor

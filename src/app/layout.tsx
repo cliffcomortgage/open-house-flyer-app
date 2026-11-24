@@ -1,10 +1,15 @@
 import type { Metadata } from "next";
-import { Open_Sans } from "next/font/google";
+import { Outfit, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "@/components/ui/sonner";
 import { Providers } from "@/components/providers";
 
-const openSans = Open_Sans({ subsets: ["latin"], variable: "--font-sans" });
+const outfit = Outfit({ subsets: ["latin"], variable: "--font-sans" });
+const plexMono = IBM_Plex_Mono({
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  variable: "--font-plex-mono",
+});
 
 export const metadata: Metadata = {
   title: "Cliffco Flyer Studio",
@@ -17,7 +22,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${openSans.variable} h-full antialiased`}>
+    <html
+      lang="en"
+      className={`${outfit.variable} ${plexMono.variable} h-full antialiased`}
+    >
       <body className="min-h-full bg-gray-50 font-sans">
         <Providers>
           {children}

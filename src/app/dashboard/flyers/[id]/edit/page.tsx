@@ -400,7 +400,7 @@ export default function EditFlyerPage() {
                 {r.headshotUrl ? (
                   <img src={r.headshotUrl} alt="" className="w-10 h-10 rounded-full object-cover" />
                 ) : (
-                  <div className="w-10 h-10 rounded-full flex items-center justify-center text-white text-sm font-bold shrink-0" style={{ backgroundColor: r.brandPrimary || "#6633cc" }}>
+                  <div className="w-10 h-10 rounded-full flex items-center justify-center text-white text-sm font-bold shrink-0" style={{ backgroundColor: r.brandPrimary || "#0d0d0d" }}>
                     {r.firstName[0]}{r.lastName[0]}
                   </div>
                 )}
@@ -557,7 +557,7 @@ export default function EditFlyerPage() {
           <Button type="button" variant="outline" onClick={() => handleSave("DRAFT")} disabled={isSaving}>
             {isSaving ? <Loader2 className="w-4 h-4 animate-spin mr-2" /> : null} Save as Draft
           </Button>
-          <Button type="button" style={{ backgroundColor: "#6633cc" }} className="text-white" onClick={() => handleSave("SAVED")} disabled={isSaving}>
+          <Button type="button" onClick={() => handleSave("SAVED")} disabled={isSaving}>
             {isSaving ? <Loader2 className="w-4 h-4 animate-spin mr-2" /> : null} Save Flyer
           </Button>
           <Button type="button" variant="outline" onClick={handleDownloadPDF} disabled={isSaving}>
@@ -584,7 +584,7 @@ export default function EditFlyerPage() {
           <Button type="button" variant="outline" onClick={back} disabled={currentVisibleStep === 0}>
             <ChevronLeft className="w-4 h-4 mr-1" /> Back
           </Button>
-          <Button type="button" style={{ backgroundColor: "#6633cc" }} className="text-white" onClick={advance} disabled={!canAdvance()}>
+          <Button type="button" onClick={advance} disabled={!canAdvance()}>
             Continue <ChevronRight className="w-4 h-4 ml-1" />
           </Button>
         </div>

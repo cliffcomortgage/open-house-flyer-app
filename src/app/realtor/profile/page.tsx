@@ -331,14 +331,14 @@ export default function RealtorProfilePage() {
           </CardHeader>
           <CardContent className="p-5">
             <div className="grid grid-cols-2 gap-4">
-              {fieldEl("brandPrimary", "Primary color", "text", "#6633cc")}
+              {fieldEl("brandPrimary", "Primary color", "text", "#0d0d0d")}
               {fieldEl("brandSecondary", "Secondary color", "text", "#0d0d0d")}
             </div>
           </CardContent>
         </Card>
 
         <div className="flex justify-end">
-          <Button type="submit" style={{ backgroundColor: "#6633cc" }} className="text-white" disabled={isSaving}>
+          <Button type="submit" disabled={isSaving}>
             {isSaving ? <><Loader2 className="w-4 h-4 mr-2 animate-spin" />Saving…</> : "Save Profile"}
           </Button>
         </div>

@@ -197,8 +197,7 @@ export default function CompliancePage() {
           <Button
             onClick={handleExport}
             disabled={selected.size === 0 || exporting}
-            style={{ backgroundColor: "#6633cc" }}
-            className="text-white gap-2"
+            className="gap-2"
           >
             {exporting ? (
               <Loader2 className="w-4 h-4 animate-spin" />
@@ -341,7 +340,7 @@ export default function CompliancePage() {
                       </td>
                       <td className="px-4 py-3">
                         {flyer.distributionState ? (
-                          <Badge variant="secondary" className="bg-purple-50 text-purple-700 border-purple-100 font-mono text-xs">
+                          <Badge variant="secondary" className="bg-slate-100 text-slate-700 border-slate-200 font-mono text-xs">
                             {flyer.distributionState}
                           </Badge>
                         ) : (

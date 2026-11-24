@@ -40,8 +40,8 @@ import {
 import type { Flyer } from "@/types";
 
 const templateColors: Record<string, string> = {
-  "modern-minimal": "#6633cc",
-  "gallery-grid": "#6633cc",
+  "modern-minimal": "#3d4040",
+  "gallery-grid": "#475569",
   "showcase-one-rate": "#bde8f1",
   "market-leader": "#0d0d0d",
 };
@@ -70,7 +70,7 @@ function FlyerCard({
   const [copied, setCopied] = useState(false);
   const [confirmOpen, setConfirmOpen] = useState(false);
   const propertyData = flyer.propertyData as any;
-  const accentColor = templateColors[flyer.templateId] || "#6633cc";
+  const accentColor = templateColors[flyer.templateId] || "#0d0d0d";
   const hasScenarios = ((flyer.loanScenarios as any[] | null)?.length ?? 0) > 0;
   const isLocked = hasScenarios && flyer.approvalStatus !== "APPROVED";
   const approvalBadge = hasScenarios ? APPROVAL_BADGE[flyer.approvalStatus] : null;
@@ -297,7 +297,7 @@ export default function FlyersPage() {
             {flyers.length} flyer{flyers.length !== 1 ? "s" : ""} total
           </p>
         </div>
-        <Button asChild style={{ backgroundColor: "#6633cc" }} className="text-white">
+        <Button asChild>
           <Link href="/dashboard/flyers/new">
             <Plus className="w-4 h-4 mr-2" />
             Create Flyer
@@ -351,7 +351,7 @@ export default function FlyersPage() {
               : "Create your first open house flyer to get started."}
           </p>
           {statusFilter === "ALL" && (
-            <Button asChild style={{ backgroundColor: "#6633cc" }} className="text-white">
+            <Button asChild>
               <Link href="/dashboard/flyers/new">
                 <Plus className="w-4 h-4 mr-2" />
                 Create your first flyer

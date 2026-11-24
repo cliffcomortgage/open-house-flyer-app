@@ -22,7 +22,7 @@ export function TemplateGalleryGrid({
   distributionState,
   onPhotoPositionChange,
 }: TemplateGalleryGridProps) {
-  const primaryColor = realtor?.brandPrimary || company.primaryColor || "#6633cc";
+  const primaryColor = realtor?.brandPrimary || company.primaryColor || "#0d0d0d";
   const photos = propertyData.photos || [];
 
   const formattedDate = propertyData.openHouseDate

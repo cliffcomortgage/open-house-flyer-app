@@ -272,8 +272,6 @@ export default function ProfilePage() {
         <div className="flex justify-end">
           <Button
             type="submit"
-            style={{ backgroundColor: "#6633cc" }}
-            className="text-white"
             disabled={isSaving}
           >
             {isSaving ? (

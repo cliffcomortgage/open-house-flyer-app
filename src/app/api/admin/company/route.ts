@@ -21,7 +21,7 @@ export async function GET() {
     company = await prisma.company.create({
       data: {
         name: "Cliffco, Inc.",
-        primaryColor: "#6633cc",
+        primaryColor: "#0d0d0d",
         secondaryColor: "#0d0d0d",
       },
     });
@@ -46,7 +46,7 @@ export async function PUT(req: NextRequest) {
     company = await prisma.company.create({
       data: {
         name: name || "Cliffco, Inc.",
-        primaryColor: primaryColor || "#6633cc",
+        primaryColor: primaryColor || "#0d0d0d",
         secondaryColor: secondaryColor || "#0d0d0d",
         website: website || null,
         phone: phone || null,

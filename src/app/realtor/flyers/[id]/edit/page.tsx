@@ -413,8 +413,7 @@ function DetailsStep({
         </Button>
         <Button
           type="button"
-          style={{ backgroundColor: "#6633cc" }}
-          className="text-white flex-1"
+          className="flex-1"
           onClick={() => onSave("SAVED")}
           disabled={isSaving}
         >
@@ -441,7 +440,7 @@ function StepIndicator({ currentStep, steps }: { currentStep: number; steps: str
                   ? "text-white"
                   : "bg-slate-100 text-slate-400"
               )}
-              style={idx === currentStep ? { backgroundColor: "#6633cc" } : undefined}
+              style={idx === currentStep ? { backgroundColor: "#0d0d0d" } : undefined}
             >
               {idx < currentStep ? <Check className="w-3.5 h-3.5" /> : idx + 1}
             </div>
@@ -587,8 +586,6 @@ export default function EditRealtorFlyerPage() {
           </Button>
           <Button
             type="button"
-            style={{ backgroundColor: "#6633cc" }}
-            className="text-white"
             onClick={advance}
             disabled={!canAdvance()}
           >
