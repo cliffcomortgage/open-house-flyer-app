@@ -26,7 +26,7 @@ export function TemplateGalleryGrid({
   const photos = propertyData.photos || [];
 
   const formattedDate = propertyData.openHouseDate
-    ? new Date(propertyData.openHouseDate).toLocaleDateString("en-US", {
+    ? new Date(propertyData.openHouseDate + "T00:00:00").toLocaleDateString("en-US", {
         weekday: "long",
         month: "long",
         day: "numeric",

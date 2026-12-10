@@ -43,7 +43,7 @@ export function TemplateShowcaseOneRate({
   const scenario = loanScenarios?.[0];
 
   const formattedDate = propertyData.openHouseDate
-    ? new Date(propertyData.openHouseDate).toLocaleDateString("en-US", {
+    ? new Date(propertyData.openHouseDate + "T00:00:00").toLocaleDateString("en-US", {
         weekday: "short",
         month: "short",
         day: "numeric",

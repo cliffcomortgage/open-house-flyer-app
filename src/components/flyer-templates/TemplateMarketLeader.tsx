@@ -242,7 +242,7 @@ export function TemplateMarketLeader({
   const scenarios = (loanScenarios || []).slice(0, 3);
 
   const formattedDate = propertyData.openHouseDate
-    ? new Date(propertyData.openHouseDate).toLocaleDateString("en-US", {
+    ? new Date(propertyData.openHouseDate + "T00:00:00").toLocaleDateString("en-US", {
         weekday: "short",
         month: "short",
         day: "numeric",
